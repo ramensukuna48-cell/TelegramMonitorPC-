@@ -1,0 +1,17 @@
+name: Build EXE
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          pip install requests psutil pillow pyinstaller
+          pyinstaller --onefile --noconsole --name monitor telegram_monitor.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: monitor-exe
+          path: dist/monitor.exe
