@@ -12,8 +12,8 @@ from threading import Thread
 # НАСТРОЙКИ (впиши свои)
 # ============================================================
 
-TELEGRAM_TOKEN = "ВСТАВЬ_СВОЙ_ТОКЕН"
-TELEGRAM_CHAT_ID = "ВСТАВЬ_СВОЙ_CHAT_ID"
+TELEGRAM_TOKEN = "9238014982:AAE5CTqKZYcsYu_A2OM8qY9XFDkkuBVgEYI" 
+TELEGRAM_CHAT_ID = "8793127792"
 
 AUTO_INTERVAL = 30        # интервал авто-скриншотов (сек)
 AUTO_ENABLED = False      # авто-скриншоты выключены по умолчанию
